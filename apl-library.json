@@ -1,0 +1,20 @@
+{
+  "name": "nnunetv2",
+  "package": "nnunetv2",
+  "version": "1.0.0",
+  "title": "مكتبة nnunetv2 — مكتبة nnunetv2 للغة APL للغة APL",
+  "description": "مكتبة nnunetv2 للغة APL. كلمات عربية للغة APL تلف حزمة nnunetv2.",
+  "entry": "nnunetv2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nnunetv2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nnunetv2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nnunetv2"
+}
